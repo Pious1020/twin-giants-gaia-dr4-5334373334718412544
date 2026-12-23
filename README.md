@@ -3,6 +3,8 @@
 > **STATUS: CLEARED as a candidate discovery (22 December 2026).** Four instruments agree, and every prior-claim check on the list has now answered. Still worth a look by hand: the live TNS page for the last six months, and SIMBAD by position.
 
 **Gaia DR4 5334373334718412544** = 2MASS J11311725-6153404 = GDS_J1131172-615340 = TIC 317931145. RA 172.82177, Dec -61.89456 (Centaurus), G = 13.77.
+**Cite as:** Singh, P. (2026), Two matching giants eclipsing each other on a highly eccentric orbit: Gaia DR4 5334373334718412544, v0.1.0, Zenodo, [doi:10.5281/zenodo.25557300](https://doi.org/10.5281/zenodo.25557300)
+
 Found 22 December 2026 from public archives, while looking for ringed planets. Unrefereed candidate; no spectrum yet. Analysis by AI agents (Claude, Anthropic) under the author's direction. Figure: `twin_giants.png`. Code: `model.py`, `final.py`, `period.py`.
 
 ## What the archives show
